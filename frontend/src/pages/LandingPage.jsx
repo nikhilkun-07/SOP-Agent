@@ -6,7 +6,6 @@ import FeatureCard from "../components/landing/FeatureCard";
 import HowItWorksStep from "../components/landing/HowItWorksStep";
 import CTASection from "../components/landing/CTASection";
 import Button from "../components/common/Button";
-
 const LandingPage = () => {
   const { isAuthenticated } = useAuth();
   const navigate = useNavigate();
@@ -56,7 +55,7 @@ const LandingPage = () => {
   return (
     <div className="min-h-screen bg-linear-to-b from-gray-50 to-white">
       <div className="relative overflow-hidden">
-        <div className="absolute inset-0 bg-grid-pattern opacity-5"></div>
+        <div className="absolute  bg-grid-pattern opacity-5"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
           <div className="text-center">
             <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6">
