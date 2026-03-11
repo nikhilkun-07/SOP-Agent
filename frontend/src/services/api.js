@@ -1,10 +1,9 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://sop-backend-lqgl.onrender.com/api",
 });
 
-// Request interceptor to add token
 API.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
   if (token) {
@@ -13,7 +12,6 @@ API.interceptors.request.use((config) => {
   return config;
 });
 
-// Response interceptor for error handling
 API.interceptors.response.use(
   (response) => response,
   (error) => {
